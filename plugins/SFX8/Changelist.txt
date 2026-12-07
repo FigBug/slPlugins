@@ -1,3 +1,6 @@
+1.2.0:
+- Fix plugin ID clash with Maths that made SFX8 appear as Maths in some hosts (FL Studio). Sessions saved with earlier SFX8 versions will need the plugin re-added.
+
 1.1.9:
 - Fix crash on load in hosts that bundle an older Visual C++ runtime (Audacity, TARecorder)
 - Fix crash on exit in hosts that quit with plugins still loaded (FL Studio)
